@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -24,6 +25,8 @@ dist-ssr
 *.sln
 *.sw?
 =======
+=======
+>>>>>>> f1ca8ea7bf0f1b0289cc02fbb7cb7f3544d6e071
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -231,4 +234,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+<<<<<<< HEAD
 >>>>>>> 0e6581d31c4bfc1ea684b133b75b9253745654a1
+=======
+>>>>>>> f1ca8ea7bf0f1b0289cc02fbb7cb7f3544d6e071
